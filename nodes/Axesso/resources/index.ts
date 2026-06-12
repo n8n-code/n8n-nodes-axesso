@@ -1,0 +1,1 @@
+export { amzDescription } from './amz';
